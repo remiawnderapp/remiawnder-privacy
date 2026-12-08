@@ -33,4 +33,4 @@ Podemos actualizar esta Política de Privacidad ocasionalmente para reflejar mej
 
 ## 6. Contacto
 Si tienes preguntas sobre esta Política de Privacidad o el manejo de tus datos, puedes contactarnos en:
-**Correo electrónico:** [remiawnderapp@gmail.com.com]
+**Correo electrónico:** remiawnderapp@gmail.com
