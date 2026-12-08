@@ -2,7 +2,7 @@
 
 **Última actualización:** Diciembre de 2026
 
-Esta Política de Privacidad describe cómo **[Tu Nombre o Atlasly]** ("nosotros", "nuestro") recopila, utiliza y protege la información cuando utilizas la aplicación móvil **ReMiawnder** (paquete `com.remiawnder`).
+Esta Política de Privacidad describe cómo **Felis & Focus Labs** ("nosotros", "nuestro") recopila, utiliza y protege la información cuando utilizas la aplicación móvil **ReMiawnder** (paquete `com.remiawnder`).
 
 ## 1. Información que recopilamos y permisos que utilizamos
 Para ofrecer las funciones principales de recordatorios inteligentes por ubicación y horario, ReMiawnder solicita los siguientes datos y permisos:
