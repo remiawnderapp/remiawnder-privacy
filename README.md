@@ -1,4 +1,43 @@
-🌐 **Idioma / Language:** [Español](#política-de-privacidad-de-remiawnder) | [English](#privacy-policy-for-remiawnder)
+🌐 **Idioma / Language:**  [English](#privacy-policy-for-remiawnder)  |  [Español](#política-de-privacidad-de-remiawnder)
+
+---
+
+# Privacy Policy for ReMiawnder
+
+**Last updated:** December 2026
+
+This Privacy Policy describes how **Felis & Focus Labs** ("we," "our," or "us") collects, uses, and protects information when you use the **ReMiawnder** mobile application (package `com.remiawnder`).
+
+## 1. Information We Collect and Permissions We Use
+To provide core smart location- and schedule-based reminder features, ReMiawnder requests the following data and permissions:
+
+- **Location data (precise, approximate, and background):** Used exclusively to display maps, search nearby places (via Google Maps and Google Places), and trigger geofence alerts when arriving at or leaving the zones you configure, even when the app is closed or not in use.
+- **Audio and voice recognition (Microphone):** Used when you activate voice dictation or the hands-free assistant to transcribe your reminders. Audio is processed to convert speech into text and is neither sold nor shared for advertising purposes.
+- **Reminders, lists, and preferences:** Your tasks, shopping lists, saved zones, and settings are stored locally on your device (local database) to work offline and protect your privacy.
+- **Device identifiers and advertising data:** If you use the ad-supported version, we use Google AdMob to display banner and rewarded ads. Google AdMob may collect device advertising identifiers and basic technical data to serve and measure ads.
+- **Purchase and subscription history:** Monthly subscriptions are processed securely through Google Play Billing. We do not have access to your banking details or credit card information; we only verify your active subscription status.
+
+## 2. Third-Party Services
+ReMiawnder integrates third-party services governed by their own privacy policies:
+- **Google Play Services / Google Play Billing** (subscription management and core services).
+- **Google Maps Platform and Google Places API** (maps, place search, and distance calculations).
+- **Google AdMob** (advertising in the free version).
+- **Voice recognition / AI services** (processing voice commands and text).
+
+## 3. Data Storage, Security, and Retention
+- Your reminders and saved locations remain in your device's local storage.
+- Communication with Google APIs (Maps, Places, Billing, and AdMob) is conducted over encrypted connections (HTTPS/TLS).
+- You can delete your reminders, zones, or history at any time directly within the app, or erase all data by uninstalling the app or clearing its storage in Android settings.
+
+## 4. Children's Privacy
+ReMiawnder is not directed to children under 13 and does not knowingly collect personal information from children.
+
+## 5. Changes to This Policy
+We may update this Privacy Policy from time to time to reflect app improvements or legal requirements. Any changes will be posted on this same page with an updated revision date.
+
+## 6. Contact Us
+If you have questions about this Privacy Policy or how your data is handled, you can contact us at:
+**Email:** remiawnderapp@gmail.com
 
 ---
 
@@ -40,40 +79,3 @@ Si tienes preguntas sobre esta Política de Privacidad o el manejo de tus datos,
 **Correo electrónico:** remiawnderapp@gmail.com
 
 ---
-
-# Privacy Policy for ReMiawnder
-
-**Last updated:** December 2026
-
-This Privacy Policy describes how **Felis & Focus Labs** ("we," "our," or "us") collects, uses, and protects information when you use the **ReMiawnder** mobile application (package `com.remiawnder`).
-
-## 1. Information We Collect and Permissions We Use
-To provide core smart location- and schedule-based reminder features, ReMiawnder requests the following data and permissions:
-
-- **Location data (precise, approximate, and background):** Used exclusively to display maps, search nearby places (via Google Maps and Google Places), and trigger geofence alerts when arriving at or leaving the zones you configure, even when the app is closed or not in use.
-- **Audio and voice recognition (Microphone):** Used when you activate voice dictation or the hands-free assistant to transcribe your reminders. Audio is processed to convert speech into text and is neither sold nor shared for advertising purposes.
-- **Reminders, lists, and preferences:** Your tasks, shopping lists, saved zones, and settings are stored locally on your device (local database) to work offline and protect your privacy.
-- **Device identifiers and advertising data:** If you use the ad-supported version, we use Google AdMob to display banner and rewarded ads. Google AdMob may collect device advertising identifiers and basic technical data to serve and measure ads.
-- **Purchase and subscription history:** Monthly subscriptions are processed securely through Google Play Billing. We do not have access to your banking details or credit card information; we only verify your active subscription status.
-
-## 2. Third-Party Services
-ReMiawnder integrates third-party services governed by their own privacy policies:
-- **Google Play Services / Google Play Billing** (subscription management and core services).
-- **Google Maps Platform and Google Places API** (maps, place search, and distance calculations).
-- **Google AdMob** (advertising in the free version).
-- **Voice recognition / AI services** (processing voice commands and text).
-
-## 3. Data Storage, Security, and Retention
-- Your reminders and saved locations remain in your device's local storage.
-- Communication with Google APIs (Maps, Places, Billing, and AdMob) is conducted over encrypted connections (HTTPS/TLS).
-- You can delete your reminders, zones, or history at any time directly within the app, or erase all data by uninstalling the app or clearing its storage in Android settings.
-
-## 4. Children's Privacy
-ReMiawnder is not directed to children under 13 and does not knowingly collect personal information from children.
-
-## 5. Changes to This Policy
-We may update this Privacy Policy from time to time to reflect app improvements or legal requirements. Any changes will be posted on this same page with an updated revision date.
-
-## 6. Contact Us
-If you have questions about this Privacy Policy or how your data is handled, you can contact us at:
-**Email:** remiawnderapp@gmail.com
