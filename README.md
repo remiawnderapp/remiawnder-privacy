@@ -12,7 +12,8 @@ This Privacy Policy describes how **Felis & Focus Labs** ("we," "our," or "us") 
 To provide core smart location- and schedule-based reminder features, ReMiawnder requests the following data and permissions:
 
 - **Location data (precise, approximate, and background):** Used exclusively to display maps, search nearby places (via Google Maps and Google Places), and trigger geofence alerts when arriving at or leaving the zones you configure, even when the app is closed or not in use.
-- **Audio and voice recognition (Microphone):** Used when you activate voice dictation or the hands-free assistant to transcribe your reminders. Audio is processed to convert speech into text and is neither sold nor shared for advertising purposes.
+- **Physical activity and motion recognition (`ACTIVITY_RECOGNITION`):** ReMiawnder is **not** a health, fitness, or medical application. This permission is used strictly on-device in real time to detect whether the device is stationary or in motion (e.g., walking or driving) solely to optimize GPS battery consumption and geofence accuracy. We do not track workouts, count steps, or collect, store, or share any health, fitness, or physical activity data.
+- **Audio and voice recognition (Microphone):** Used when you activate voice dictation to transcribe your reminders. Audio is processed to convert speech into text and is neither sold nor shared for advertising purposes.
 - **Reminders, lists, and preferences:** Your tasks, shopping lists, saved zones, and settings are stored locally on your device (local database) to work offline and protect your privacy.
 - **Device identifiers and advertising data:** If you use the ad-supported version, we use Google AdMob to display banner and rewarded ads. Google AdMob may collect device advertising identifiers and basic technical data to serve and measure ads.
 - **Purchase and subscription history:** Monthly subscriptions are processed securely through Google Play Billing. We do not have access to your banking details or credit card information; we only verify your active subscription status.
@@ -51,7 +52,8 @@ Esta Política de Privacidad describe cómo **Felis & Focus Labs** ("nosotros", 
 Para ofrecer las funciones principales de recordatorios inteligentes por ubicación y horario, ReMiawnder solicita los siguientes datos y permisos:
 
 - **Datos de ubicación (precisa, aproximada y en segundo plano):** Se utilizan exclusivamente para mostrar mapas, buscar lugares cercanos (mediante Google Maps y Google Places) y activar alertas de geocercas al llegar o salir de las zonas que tú configures, incluso cuando la aplicación está cerrada o no está en uso.
-- **Audio y reconocimiento de voz (Micrófono):** Se utiliza cuando activas el dictado por voz o el asistente manos libres para transcribir tus recordatorios. El audio se procesa para convertir tu voz en texto y no se vende ni se comparte con fines publicitarios.
+- **Reconocimiento de actividad física y movimiento (`ACTIVITY_RECOGNITION`):** ReMiawnder **no** es una aplicación de salud, ejercicio ni uso médico. Este permiso se utiliza estrictamente de forma local y en tiempo real para detectar si el dispositivo está en reposo o en movimiento (por ejemplo, caminando o en vehículo) con el único fin de optimizar el consumo de batería del GPS y la precisión de las geocercas. No registramos rutinas ni pasos, ni recopilamos, almacenamos o compartimos datos de salud o actividad física.
+- **Audio y reconocimiento de voz (Micrófono):** Se utiliza cuando activas el dictado por voz para transcribir tus recordatorios. El audio se procesa para convertir tu voz en texto y no se vende ni se comparte con fines publicitarios.
 - **Recordatorios, listas y preferencias:** Tus tareas, listas de compras, zonas guardadas y configuraciones se almacenan localmente en tu dispositivo (base de datos local) para funcionar sin conexión y proteger tu privacidad.
 - **Identificadores de dispositivo y datos de publicidad:** Si utilizas la versión con anuncios, utilizamos Google AdMob para mostrar banners y anuncios recompensados. Google AdMob puede recopilar identificadores de publicidad del dispositivo y datos técnicos básicos para mostrar y medir anuncios.
 - **Historial de compras y suscripciones:** Las suscripciones mensuales se procesan de forma segura a través de Google Play Billing. Nosotros no tenemos acceso a tus datos bancarios ni tarjetas de crédito; únicamente verificamos el estado activo de tu suscripción.
@@ -77,5 +79,3 @@ Podemos actualizar esta Política de Privacidad ocasionalmente para reflejar mej
 ## 6. Contacto
 Si tienes preguntas sobre esta Política de Privacidad o el manejo de tus datos, puedes contactarnos en:
 **Correo electrónico:** remiawnderapp@gmail.com
-
----
